@@ -42,7 +42,7 @@ Execute:
 
 This displays your three latest commits
 
-# CREATING BRANCHES
+# CREATING BRANCHES  -------------------------------
 
 - main: Stable trading dashboard.
 - feature/live-market-table: Development of your live market table.
@@ -57,11 +57,11 @@ We will create a branch called:
 This will eventually be where we develop your first live trading webpage table.
 
 Make sure you're still inside:
-C:\trading1\trade_dashboard
+`C:\trading1\trade_dashboard`
 
 
 Execute:
-git switch -c feature/live-market-table
+`git switch -c feature/live-market-table`
 
 
 Let's break that down:
@@ -74,8 +74,7 @@ Switched to a new branch 'feature/live-market-table'
 
 3. Verify your new branch
 Execute:
-git branch
-
+`git branch`
 
 You should see:
 * feature/live-market-table
@@ -85,18 +84,16 @@ You should see:
 The asterisk * identifies your currently active branch.
 
 Also execute:
-git status
-
+`git status`
 
 Your working tree should still be clean.
 4. Learn how to switch between branches
 To return to your stable branch:
-git switch main
+`git switch main`
 
 
 To return to your feature branch:
-git switch feature/live-market-table
-
+`git switch feature/live-market-table`
 
 Notice that switching branches doesn't delete either branch.
 
@@ -113,3 +110,64 @@ git status
 git switch main
 
 git switch feature/live-market-table
+
+# Make a change on your feature branch
+`git switch feature/live-market-table`
+`code .`
+`git status`
+`git diff`
+`git add README.md`
+`git commit -m "Start live market table feature"`
+
+# Push your feature branch to GitHub
+`git branch`
+`git push -u origin feature/live-market-table`
+
+<!-- Let's understand this command
+Part	               Meaning
+git push	            Upload your local commits
+-u                     	Set up upstream tracking
+origin	                 Your GitHub repository
+feature/live-market-table	The branch being uploaded -->
+
+`git push` After this first push, you can normally use just:
+`git pull` And to download updates
+
+# Verify it on GitHub
+Open your repository:
+Open trade_dashboard on GitHubOn GitHub:
+1. Find the branch selector, which probably displays main.
+2. Click it.
+3. Look for feature/live-market-table.
+4. Select that branch.
+5. Open README.md.
+
+# Phase 7 — Pull Requests and merging              --- happens in github
+# Step 7.1 — Create your first Pull Request         --- happens in github
+# Step 7.2 — Give the Pull Request a title          --- happens in github
+
+# Step 7.4 — Verify the merge from PowerShell
+`git switch main`
+`git fetch origin`
+`git pull origin main`
+`git log --oneline --graph --all`
+
+# Phase 8 — .gitignore and protecting sensitive information
+
+# 8.4 Test whether Git is ignoring the files
+Let's test this rather than simply assuming it works.
+
+Open PowerShell and run:
+`git check-ignore -v .env`
+
+You should see a result showing that .env is ignored by a rule in .gitignore.
+Now test the virtual environment:
+`git check-ignore -v .venv/`
+
+And the data folder:
+`git check-ignore -v data/`
+
+These commands test the ignore rules even if those folders or files haven't been created yet.
+
+Finally, run:
+`git status`
