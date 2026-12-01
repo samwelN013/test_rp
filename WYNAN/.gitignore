@@ -1,0 +1,38 @@
+# --- environment related -------
+.venv_prj1/
+.venv_wynan/
+.env
+.vscode/
+
+.idea/
+
+# ---------- folders to ignore ----------
+__DUCKdb_1/_inputs/
+__DUCKdb_1/_outputs/
+
+__DUCKdb_2/_inputs/
+__DUCKdb_2/_outputs/
+#------------
+_1inputs/
+#--------------
+_3agg_backtest/__input_ag/
+_3agg_backtest/__output_ag/
+#----------
+_4charts/
+_5outputs/
+_5backtest_results/
+
+# ------- files to ignore -----------
+# *.ipynb
+*.csv
+# *.db
+*.parquet
+
+# -------- file in folder ----------
+__DUCKdb/*.csv
+___journals/*.env
+___journals/_input_j/*.env
+
+
+
+
