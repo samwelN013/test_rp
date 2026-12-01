@@ -8,7 +8,25 @@ HIST_DIR = BASE_DIR / "binance_aggts_hist"
 
 # Exact uncommented column list from your notebook
 FWD_COLS = [
+    # first column
     "open_time",
+    # useful column
+    "bar_volatility_bh",
+    "rvol_bh",
+    "delta_imbalance_pct_bh",
+    "delta_divergence",
+    "prc_change_window_bh",
+    "rel_price_pct_change",
+    "return_to_pivot_pct",
+    # other columns
+    "std_delta_bull_dominance",
+    "std_delta_bear_dominance",
+    "buy_ratio_bh",
+    "buy_pressure_persistence",
+    "sell_ratio_bh",
+    "sell_pressure_persistence",
+    "bars_to_pivot",
+    # columns put at the end
     "potential_pivot_bh",
     "actual_pivot_bh",
     "swing_point_wcks_bh",
@@ -18,20 +36,6 @@ FWD_COLS = [
     "price_bear_persistence",
     "rvol_persistence",
     "rvol_intensity",
-    "bar_volatility_bh",
-    "rvol_bh",
-    "delta_imbalance_pct_bh",
-    "delta_divergence",
-    "prc_change_window_bh",
-    "rel_price_pct_change",
-    "return_to_pivot_pct",
-    "std_delta_bull_dominance",
-    "std_delta_bear_dominance",
-    "buy_ratio_bh",
-    "buy_pressure_persistence",
-    "sell_ratio_bh",
-    "sell_pressure_persistence",
-    "bars_to_pivot",
 ]
 
 
@@ -53,7 +57,10 @@ def _load_aggregated_ohlcv(symbol: str, timeframe: str) -> pd.DataFrame:
     if not folder.exists():
         raise FileNotFoundError(f"Symbol folder not found: {folder}")
 
-    all_files = sorted(folder.glob("*.parquet"))
+    
+    # Ignore any hidden .tmp_* staging files
+    all_files = sorted(f for f in folder.glob("*.parquet") if not f.name.startswith("."))
+
     daily_files = [f.as_posix() for f in all_files if "_H" not in f.name]
     hourly_shards = [f.as_posix() for f in all_files if "_H" in f.name]
 

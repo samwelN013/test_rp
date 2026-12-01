@@ -607,19 +607,19 @@ def download_and_convert(symbol: str = "SOLUSDT", prev_days: int = 30):
 
 
 if __name__ == "__main__":
-    # download_and_convert(symbol="TAOUSDT", prev_days=33)
-    # download_and_convert(symbol="BTCUSDT", prev_days=33)
-    # download_and_convert(symbol="SOLUSDT", prev_days=33)
-    # download_and_convert(symbol="ADAUSDT", prev_days=33)
-    # download_and_convert(symbol="XAUUSDT", prev_days=33)
+    download_and_convert(symbol="TAOUSDT", prev_days=33)
+    download_and_convert(symbol="BTCUSDT", prev_days=33)
+    download_and_convert(symbol="SOLUSDT", prev_days=33)
+    download_and_convert(symbol="ADAUSDT", prev_days=33)
+    download_and_convert(symbol="WLDUSDT", prev_days=33)
 
-    rolling_days = 33
-    symbols = [
-    "ADAUSDT", "WLDUSDT", "TAOUSDT", "HYPEUSDT",
-    "INJUSDT", "ARBUSDT", "UNIUSDT", "NEARUSDT","ICPUSDT", "TIAUSDT",
-    "SOLUSDT", "XRPUSDT", "DOGEUSDT", "BNBUSDT", "ETHUSDT", "BTCUSDT",
-    "XAUUSDT"
-    ] 
+    # rolling_days = 33
+    # symbols = [
+    # "ADAUSDT", "WLDUSDT", "TAOUSDT", "HYPEUSDT",
+    # "INJUSDT", "ARBUSDT", "UNIUSDT", "NEARUSDT","ICPUSDT", "TIAUSDT",
+    # "SOLUSDT", "XRPUSDT", "DOGEUSDT", "BNBUSDT", "ETHUSDT", "BTCUSDT",
+    # "XAUUSDT"
+    # ] 
 
-    for coinpair in symbols:
-        download_and_convert(symbol=coinpair, prev_days=rolling_days)
+    # for coinpair in symbols:
+    #     download_and_convert(symbol=coinpair, prev_days=rolling_days)
