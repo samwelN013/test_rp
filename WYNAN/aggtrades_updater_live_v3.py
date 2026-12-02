@@ -687,13 +687,13 @@ if __name__ == "__main__":
         "ICPUSDT",
         "TIAUSDT",
 
-        # "SOLUSDT",
-        # "XRPUSDT",
-        # "DOGEUSDT",
-        # "BNBUSDT",
-        # "ETHUSDT",
-        # "BTCUSDT",
-        # "XAUUSDT",
+        "SOLUSDT",
+        "XRPUSDT",
+        "DOGEUSDT",
+        "BNBUSDT",
+        "ETHUSDT",
+        "BTCUSDT",
+        "XAUUSDT",
     ]
 
     print("=================================================================")
