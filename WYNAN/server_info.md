@@ -115,3 +115,50 @@ PowerShell
 (Optional: If you want to lock the link so only your email can open it via a one-time PIN, run cloudflared tunnel --url [http://127.0.0.1:8000](http://127.0.0.1:8000) --allowed-mail your_email@gmail.com.)
 
 Open the generated link (e.g., [https://random-words.trycloudflare.com](https://random-words.trycloudflare.com)) on your phone over mobile data. It stays live as long as your PC and that terminal window stay running.
+
+
+# 1. Install cloudflared on Ubuntu                UBUNTU    cloudflared
+
+Copy and run these commands in your Ubuntu terminal:
+
+# 1. Create keyrings directory
+`sudo mkdir -p --mode=0755 /usr/share/keyrings`
+then
+`sudo apt  install curl  # version 8.5.0-2ubuntu10.10`
+
+# 2. Add Cloudflare GPG signing key
+`curl -fsSL https://pkg.cloudflare.com/cloudflare-main.gpg | sudo tee /usr/share/keyrings/cloudflare-main.gpg >/dev/null`
+
+# 3. Add Cloudflare repository
+echo 'deb [signed-by=/usr/share/keyrings/cloudflare-main.gpg] https://pkg.cloudflare.com/cloudflared any main' | sudo tee /etc/apt/sources.list.d/cloudflared.list
+
+# 4. Update package lists
+`sudo apt update`
+
+# 5. Install cloudflared
+`sudo apt install cloudflared -y`
+
+These are Cloudflare's official installation instructions. Cloudflare Docs+1
+
+2. Verify installation
+`cloudflared --version`
+3. Run your FastAPI application
+First, start FastAPI:
+`uvicorn main:app --host 127.0.0.1 --port 8000`
+4. Open another Ubuntu terminal and start Cloudflare Tunnel
+`cloudflared tunnel --url http://127.0.0.1:8000`
+Ubuntu equivalent
+This is exactly equivalent to your Windows PowerShell command:
+Windows PowerShell	Ubuntu Linux
+cloudflared tunnel --url http://127.0.0.1:8000	cloudflared tunnel --url http://127.0.0.1:8000`
+
+5. What happens next?
+Cloudflare will generate a temporary public URL resembling:
+`https://random-words.trycloudflare.com`
+You can use that URL to access your FastAPI application from another computer or network.
+
+Important: Keep both processes running:
+- Terminal 1: FastAPI (Uvicorn).
+- Terminal 2: Cloudflare Tunnel.
+Quick Tunnels are temporary development tunnels, not permanent production deployments.
+One thing worth learning for your server administration: Later, you can configure both FastAPI and Cloudflare Tunnel to run as background Linux services using systemd, so you won't need to keep terminal windows open.
