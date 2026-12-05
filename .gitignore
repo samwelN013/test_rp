@@ -31,7 +31,5 @@ _5backtest_results/
 __DUCKdb/*.csv
 ___journals/*.env
 ___journals/_input_j/*.env
-
-
-
-
+NOTIFIC/*.env
+WYNAN/*.env
