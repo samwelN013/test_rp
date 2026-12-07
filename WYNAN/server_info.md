@@ -5,6 +5,8 @@
 # 1 Launch live server , on parent pc
 `uvicorn app:app --host 127.0.0.1 --port 8000 --reload`
 
+
+
 127.0.0.1 is a loopback address, meaning your computer only accepts connections from itself. To open it up to your other devices on the same network, follow these three steps:
 
  # 2 Launch live server , on parent pc , view on devices on the same network (wifi)
@@ -145,6 +147,10 @@ These are Cloudflare's official installation instructions. Cloudflare Docs+1
 3. Run your FastAPI application
 First, start FastAPI:
 `uvicorn main:app --host 127.0.0.1 --port 8000`
+
+OR 
+`cloudflared tunnel --protocol http2 --url http://127.0.0.1:8000`
+
 4. Open another Ubuntu terminal and start Cloudflare Tunnel
 `cloudflared tunnel --url http://127.0.0.1:8000`
 Ubuntu equivalent

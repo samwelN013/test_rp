@@ -1,9 +1,12 @@
 # --- environment related -------
-.venv_prj1/
+# ---------windows venv --------
+.venv_prj1/   
+# ----- ubuntu server venv -------
+.venv_prj1_server/
 .env
 .vscode/
 
-.idea/
+.idea/ 
 
 # ---------- folders to ignore ----------
 __DUCKdb_1/_inputs/
