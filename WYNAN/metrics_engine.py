@@ -30,6 +30,7 @@ FWD_COLS = [
     "potential_pivot_bh",
     "actual_pivot_bh",
     "swing_point_wcks_bh",
+    #unnecessary
     "price_bull_dominance",
     "price_bear_dominance",
     "price_bull_persistence",
