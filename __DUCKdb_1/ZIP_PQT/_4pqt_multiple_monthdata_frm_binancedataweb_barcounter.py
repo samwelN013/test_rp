@@ -11,9 +11,9 @@ from tqdm import tqdm
 # ==========================================
 # CONFIGURATION
 # ==========================================
-SYMBOL = "WLDUSDT"
-START_MONTH = "9/2026"  # Format: MM/YYYY
-END_MONTH = "11/2026"  # Format: MM/YYYY
+SYMBOL = "ETHUSDT"
+START_MONTH = "1/2022"  # Format: MM/YYYY
+END_MONTH = "12/2022"  # Format: MM/YYYY
 
 # Market type: 'um' (USD-M Futures) or 'cm' (COIN-M Futures)
 MARKET_TYPE = "um"
