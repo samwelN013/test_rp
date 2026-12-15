@@ -11,9 +11,9 @@ from tqdm import tqdm
 # ==========================================
 # CONFIGURATION
 # ==========================================
-SYMBOL = "ETHUSDT"
-START_MONTH = "1/2022"  # Format: MM/YYYY
-END_MONTH = "12/2022"  # Format: MM/YYYY
+SYMBOL = "BTCUSDT"
+START_MONTH = "1/2023"  # Format: MM/YYYY
+END_MONTH = "12/2023"  # Format: MM/YYYY
 
 # Market type: 'um' (USD-M Futures) or 'cm' (COIN-M Futures)
 MARKET_TYPE = "um"
