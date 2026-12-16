@@ -36,3 +36,6 @@ ___journals/*.env
 ___journals/_input_j/*.env
 NOTIFIC/*.env
 WYNAN/*.env
+
+# ----------- more folders
+_8MKT_LABELS/_inputs/
