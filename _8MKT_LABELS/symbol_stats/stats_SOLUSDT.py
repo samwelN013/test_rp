@@ -30,7 +30,6 @@ day_prc_change_window_bh_75th_percentile = 1.30
 day_prc_change_window_bh_90th_percentile = 3.75
 
 # when price change % on absolute values
-
 #----- day_abs_prc_change_window_bh Statitics  ----
 day_abs_prc_change_window_bh_min             = 0.00
 day_abs_prc_change_window_bh_max             = 14.97
@@ -83,6 +82,7 @@ day_delta_imbalance_pct_bh_50th_percentile = -0.80
 day_delta_imbalance_pct_bh_75th_percentile = 0.70
 day_delta_imbalance_pct_bh_90th_percentile = 2.36
 
+# when delta imbalance pct on absolute values
 #----- day_abs_delta_imbalance_pct_bh Statitics  ----
 day_abs_delta_imbalance_pct_bh_min             = 0.00
 day_abs_delta_imbalance_pct_bh_max             = 7.75
