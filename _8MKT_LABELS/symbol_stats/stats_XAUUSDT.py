@@ -95,8 +95,106 @@ day_abs_delta_imbalance_pct_bh_50th_percentile = 2.05
 day_abs_delta_imbalance_pct_bh_75th_percentile = 3.62
 day_abs_delta_imbalance_pct_bh_90th_percentile = 5.79
 
-
 #-----day Delta divergence Statitics  ----
 Total_rows= 315
 True_values= 146
 abs_delta_imbalance_pct_bh_percentage_of_true_values : 46.35 
+
+# ========================================== 1 hour timeframe ======================
+
+#----- hour_rvol_bh Statitics  ----
+hour_rvol_bh_min             = 0.02
+hour_rvol_bh_max             = 14.26
+hour_rvol_bh_range           = 14.25
+hour_rvol_bh_mean            = 1.11
+hour_rvol_bh_median          = 0.81
+hour_rvol_bh_variance        = 1.34
+hour_rvol_bh_std_dev         = 1.16
+hour_rvol_bh_25th_percentile = 0.47
+hour_rvol_bh_50th_percentile = 0.81
+hour_rvol_bh_75th_percentile = 1.36
+hour_rvol_bh_90th_percentile = 2.22
+
+#----- hour_prc_change_window_bh Statitics  ----
+hour_prc_change_window_bh_min             = -5.39
+hour_prc_change_window_bh_max             = 2.55
+hour_prc_change_window_bh_range           = -2.84
+hour_prc_change_window_bh_mean            = -0.00
+hour_prc_change_window_bh_median          = 0.00
+hour_prc_change_window_bh_variance        = 0.09
+hour_prc_change_window_bh_std_dev         = 0.30
+hour_prc_change_window_bh_25th_percentile = -0.10
+hour_prc_change_window_bh_50th_percentile = 0.00
+hour_prc_change_window_bh_75th_percentile = 0.10
+hour_prc_change_window_bh_90th_percentile = 0.27
+# when price change % on absolute values
+#----- hour_abs_prc_change_window_bh Statitics  ----
+hour_abs_prc_change_window_bh_min             = 0.00
+hour_abs_prc_change_window_bh_max             = 5.39
+hour_abs_prc_change_window_bh_range           = 5.39
+hour_abs_prc_change_window_bh_mean            = 0.18
+hour_abs_prc_change_window_bh_median          = 0.10
+hour_abs_prc_change_window_bh_variance        = 0.06
+hour_abs_prc_change_window_bh_std_dev         = 0.25
+hour_abs_prc_change_window_bh_25th_percentile = 0.03
+hour_abs_prc_change_window_bh_50th_percentile = 0.10
+hour_abs_prc_change_window_bh_75th_percentile = 0.23
+hour_abs_prc_change_window_bh_90th_percentile = 0.41
+
+#----- hour_bar_volatility_bh Statitics  ----
+hour_bar_volatility_bh_min             = 0.00
+hour_bar_volatility_bh_max             = 7.11
+hour_bar_volatility_bh_range           = 7.11
+hour_bar_volatility_bh_mean            = 0.36
+hour_bar_volatility_bh_median          = 0.28
+hour_bar_volatility_bh_variance        = 0.14
+hour_bar_volatility_bh_std_dev         = 0.37
+hour_bar_volatility_bh_25th_percentile = 0.13
+hour_bar_volatility_bh_50th_percentile = 0.28
+hour_bar_volatility_bh_75th_percentile = 0.46
+hour_bar_volatility_bh_90th_percentile = 0.72
+
+#----- hour_rel_price_pct_change Statitics  ----
+hour_rel_price_pct_change_min             = 0.00
+hour_rel_price_pct_change_max             = 12.70
+hour_rel_price_pct_change_range           = 12.70
+hour_rel_price_pct_change_mean            = 1.06
+hour_rel_price_pct_change_median          = 0.72
+hour_rel_price_pct_change_variance        = 1.39
+hour_rel_price_pct_change_std_dev         = 1.18
+hour_rel_price_pct_change_25th_percentile = 0.30
+hour_rel_price_pct_change_50th_percentile = 0.72
+hour_rel_price_pct_change_75th_percentile = 1.40
+hour_rel_price_pct_change_90th_percentile = 2.32
+
+#----- hour_delta_imbalance_pct_bh Statitics  ----
+hour_delta_imbalance_pct_bh_min             = -92.92
+hour_delta_imbalance_pct_bh_max             = 89.59
+hour_delta_imbalance_pct_bh_range           = -3.34
+hour_delta_imbalance_pct_bh_mean            = -0.65
+hour_delta_imbalance_pct_bh_median          = -0.79
+hour_delta_imbalance_pct_bh_variance        = 213.17
+hour_delta_imbalance_pct_bh_std_dev         = 14.60
+hour_delta_imbalance_pct_bh_25th_percentile = -7.82
+hour_delta_imbalance_pct_bh_50th_percentile = -0.79
+hour_delta_imbalance_pct_bh_75th_percentile = 6.32
+hour_delta_imbalance_pct_bh_90th_percentile = 15.52
+# when delta imbalance pct on absolute values
+#----- hour_abs_delta_imbalance_pct_bh Statitics  ----
+hour_abs_delta_imbalance_pct_bh_min             = 0.00
+hour_abs_delta_imbalance_pct_bh_max             = 92.92
+hour_abs_delta_imbalance_pct_bh_range           = 92.92
+hour_abs_delta_imbalance_pct_bh_mean            = 10.28
+hour_abs_delta_imbalance_pct_bh_median          = 7.05
+hour_abs_delta_imbalance_pct_bh_variance        = 107.94
+hour_abs_delta_imbalance_pct_bh_std_dev         = 10.39
+hour_abs_delta_imbalance_pct_bh_25th_percentile = 3.14
+hour_abs_delta_imbalance_pct_bh_50th_percentile = 7.05
+hour_abs_delta_imbalance_pct_bh_75th_percentile = 14.10
+hour_abs_delta_imbalance_pct_bh_90th_percentile = 23.17
+
+#-----hour Delta divergence Statitics  ----
+Total_rows= 7997
+True_values= 2879
+abs_delta_imbalance_pct_bh_percentage_of_true_values : 36.00 
+# ==============================================================
